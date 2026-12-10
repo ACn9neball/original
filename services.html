@@ -1,0 +1,86 @@
+<html lang="en">
+  <!-- Title: W3Schools JavaScript HTML DOM
+Link: https://www.w3schools.com/js/js_htmldom.asp
+Note: Used as a reference for dynamically rendering products, updating content, and working with page elements. -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Products & Services - Sweet Crumbs Bakery</title>
+    <link rel="stylesheet" href="_css_assets/style.css" />
+    <meta
+      name="description"
+      content="Explore our delicious selection of freshly baked goods and specialized services crafted with love for every occasion."
+    />
+    <meta
+      name="keywords"
+      content="bakery products, custom cakes, baked goods, Sweet Crumbs Bakery, Durban bakery"
+    />
+    <meta name="author" content="Sweet Crumbs Bakery" />
+    <link rel="icon" href="logo.jpeg" />
+    <script src="_js_assets/script.js" defer></script>
+  </head>
+  <body>
+    <!-- Header Section -->
+    <header>
+      <div class="navbar">
+        <div class="logo">
+          <img src="logo.jpeg" alt="Sweet Crumbs Bakery logo" />
+          <span>Sweet Crumbs</span>
+        </div>
+        <nav class="nav-links" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html" class="active">Products</a>
+          <a href="project.html">Project</a>
+          <a href="quote.html">Order</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button class="hamburger" type="button" aria-label="Toggle navigation">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="products-services">
+        <h2>Our Bakery Collection</h2>
+        <p>
+          Explore our handcrafted favourites, from celebration cakes to buttery
+          pastries and sweet treats made fresh every day.
+        </p>
+
+        <section class="toolbar" aria-label="Search, filter and sort services">
+          <div>
+            <label for="search">Search services</label>
+            <input
+              type="search"
+              id="search"
+              placeholder="e.g. cake, cookie, pastry"
+            />
+          </div>
+          <div>
+            <label for="category">Category</label>
+            <select id="category"></select>
+          </div>
+          <div>
+            <label for="sort">Sort by</label>
+            <select id="sort"></select>
+          </div>
+        </section>
+
+        <div class="products-grid" id="products-grid"></div>
+      </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+      <p>2026 Sweet Crumbs Bakery. All rights reserved.</p>
+      <p>
+        Operating in South Africa |
+        <a href="mailto:info@sweetcrumbsbakery.co.za"
+          >info@sweetcrumbsbakery.co.za</a
+        >
+      </p>
+    </footer>
+  </body>
+</html>
