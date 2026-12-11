@@ -1,17 +1,8 @@
-<!-- Title: Sweet Crumbs Bakery Project README
-Link: README.md
-Note: Project documentation, changelog, and reference list for the website build. -->
-Sweet Crumbs Bakery Website Project
-
-Project Title
-
-Sweet Crumbs Bakery Website Proposal
+# Sweet Crumbs Bakery Website Project
 
 ⸻
 
-Changelog
-
-## [Unreleased]
+## Changelog
 
 ### Added
 - Planned project documentation and website proposal structure for Sweet Crumbs Bakery.
